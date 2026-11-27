@@ -25,7 +25,8 @@
     "test:init": "node --test scripts/drop-worktree-marker.test.mjs",
     "optimize:images": "wiki optimize-images",
     "check": "wiki check",
-    "test:choice-types": "node --test scripts/build-choice-types.test.mjs"
+    "test:choice-types": "node --test scripts/build-choice-types.test.mjs",
+    "prepare": "wiki install-hooks"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.1",
