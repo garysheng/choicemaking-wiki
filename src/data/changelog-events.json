@@ -1,6 +1,206 @@
 {
   "changeEvents": [
     {
+      "id": "patterns/mark-up@638216e58a42e517303304fc935c385f92dba483",
+      "type": "updated",
+      "date": "2026-11-06T14:58:20-05:00",
+      "docKey": "patterns/mark-up",
+      "routePath": "/patterns/mark-up",
+      "section": "patterns",
+      "title": "Mark up",
+      "description": "Say what to change, on the exact part. Example: Comments on a design doc."
+    },
+    {
+      "id": "reference/use-these-choice-types@fccb031c43c15b8ee453c927d8ef295665daad42",
+      "type": "new",
+      "date": "2026-11-06T12:30:30-05:00",
+      "docKey": "reference/use-these-choice-types",
+      "routePath": "/reference/use-these-choice-types",
+      "section": "reference",
+      "title": "Use these choice types in your application",
+      "description": "How any AI application reads the 18 choice types, names the type of each choice, and tests that no choice goes without a type."
+    },
+    {
+      "id": "patterns/accept-or-reject@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/accept-or-reject",
+      "routePath": "/patterns/accept-or-reject",
+      "section": "patterns",
+      "title": "Accept or reject",
+      "description": "Say yes or no to each item, one or thousands. Example: Send this text, or 478 trip photos."
+    },
+    {
+      "id": "patterns/arrange@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/arrange",
+      "routePath": "/patterns/arrange",
+      "section": "patterns",
+      "title": "Arrange",
+      "description": "Decide the order and structure. Example: The order of an album."
+    },
+    {
+      "id": "patterns/combine@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/combine",
+      "routePath": "/patterns/combine",
+      "section": "patterns",
+      "title": "Combine",
+      "description": "Take parts from several options. Example: The verse from take 2 and the chorus from take 5."
+    },
+    {
+      "id": "patterns/edit@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/edit",
+      "routePath": "/patterns/edit",
+      "section": "patterns",
+      "title": "Edit",
+      "description": "Make the change yourself. Example: Rewrite the sentence."
+    },
+    {
+      "id": "patterns/hand-off@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/hand-off",
+      "routePath": "/patterns/hand-off",
+      "section": "patterns",
+      "title": "Hand off",
+      "description": "Give this choice to someone else. Example: Let the AI choose this one."
+    },
+    {
+      "id": "patterns/look-further@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/look-further",
+      "routePath": "/patterns/look-further",
+      "section": "patterns",
+      "title": "Look further",
+      "description": "Refuse to decide yet, and get more. Example: Order one more test."
+    },
+    {
+      "id": "patterns/mark-up@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/mark-up",
+      "routePath": "/patterns/mark-up",
+      "section": "patterns",
+      "title": "Mark up",
+      "description": "Say what to change, on the exact part. Example: Comments on a design doc."
+    },
+    {
+      "id": "patterns/pick-one@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/pick-one",
+      "routePath": "/patterns/pick-one",
+      "section": "patterns",
+      "title": "Pick one",
+      "description": "Choose one from a few. Example: A brand direction."
+    },
+    {
+      "id": "patterns/rank@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/rank",
+      "routePath": "/patterns/rank",
+      "section": "patterns",
+      "title": "Rank",
+      "description": "Put items in order of preference. Example: What to build first."
+    },
+    {
+      "id": "patterns/rate@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/rate",
+      "routePath": "/patterns/rate",
+      "section": "patterns",
+      "title": "Rate",
+      "description": "Score an item on a scale. Example: Score a candidate on a rubric."
+    },
+    {
+      "id": "patterns/say-what-you-want@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/say-what-you-want",
+      "routePath": "/patterns/say-what-you-want",
+      "section": "patterns",
+      "title": "Say what you want",
+      "description": "Put your intent in your own words. Example: Brief a designer."
+    },
+    {
+      "id": "patterns/set-a-rule@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/set-a-rule",
+      "routePath": "/patterns/set-a-rule",
+      "section": "patterns",
+      "title": "Set a rule",
+      "description": "Decide once, for every future case. Example: Never use this color, or a spending cap."
+    },
+    {
+      "id": "patterns/set-a-value@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/set-a-value",
+      "routePath": "/patterns/set-a-value",
+      "section": "patterns",
+      "title": "Set a value",
+      "description": "Choose a number on a range. Example: A salary offer, or a dose."
+    },
+    {
+      "id": "patterns/set-what-matters@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/set-what-matters",
+      "routePath": "/patterns/set-what-matters",
+      "section": "patterns",
+      "title": "Set what matters",
+      "description": "Choose the criteria for good. Example: Trust matters more than novelty."
+    },
+    {
+      "id": "patterns/sort@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/sort",
+      "routePath": "/patterns/sort",
+      "section": "patterns",
+      "title": "Sort",
+      "description": "Put items into groups or slots. Example: Sort notes into themes."
+    },
+    {
+      "id": "patterns/split@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/split",
+      "routePath": "/patterns/split",
+      "section": "patterns",
+      "title": "Split",
+      "description": "Divide a fixed amount. Example: A budget across projects."
+    },
+    {
+      "id": "patterns/steer@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/steer",
+      "routePath": "/patterns/steer",
+      "section": "patterns",
+      "title": "Steer",
+      "description": "Say"
+    },
+    {
+      "id": "patterns/stop@a7e2cffd847a8b75dac0fd113d0c3e88fd125d3a",
+      "type": "updated",
+      "date": "2026-11-06T12:27:26-05:00",
+      "docKey": "patterns/stop",
+      "routePath": "/patterns/stop",
+      "section": "patterns",
+      "title": "Stop",
+      "description": "Halt what is running. Example: Stop an agent mid-task."
+    },
+    {
       "id": "patterns/accept-or-reject@2ccb64c026ccf067bdb94f16421f37bcd000bc81",
       "type": "new",
       "date": "2026-11-05T22:54:12-05:00",
@@ -322,89 +522,97 @@
     }
   ],
   "pageDates": {
+    "patterns/mark-up": {
+      "updated": "2026-11-06T14:58:20-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "reference/index": {
+      "updated": "2026-11-06T12:30:30-05:00",
+      "created": "2026-11-05T20:34:32-06:00"
+    },
+    "reference/use-these-choice-types": {
+      "updated": "2026-11-06T12:30:30-05:00",
+      "created": "2026-11-06T12:30:30-05:00"
+    },
     "patterns/accept-or-reject": {
-      "updated": "2026-11-05T22:54:12-05:00",
+      "updated": "2026-11-06T12:27:26-05:00",
       "created": "2026-11-05T22:54:12-05:00"
     },
     "patterns/arrange": {
-      "updated": "2026-11-05T22:54:12-05:00",
+      "updated": "2026-11-06T12:27:26-05:00",
       "created": "2026-11-05T22:54:12-05:00"
     },
     "patterns/combine": {
-      "updated": "2026-11-05T22:54:12-05:00",
+      "updated": "2026-11-06T12:27:26-05:00",
       "created": "2026-11-05T22:54:12-05:00"
     },
     "patterns/edit": {
-      "updated": "2026-11-05T22:54:12-05:00",
+      "updated": "2026-11-06T12:27:26-05:00",
       "created": "2026-11-05T22:54:12-05:00"
     },
     "patterns/hand-off": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/index": {
-      "updated": "2026-11-05T22:54:12-05:00",
+      "updated": "2026-11-06T12:27:26-05:00",
       "created": "2026-11-05T22:54:12-05:00"
     },
     "patterns/look-further": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/mark-up": {
-      "updated": "2026-11-05T22:54:12-05:00",
+      "updated": "2026-11-06T12:27:26-05:00",
       "created": "2026-11-05T22:54:12-05:00"
     },
     "patterns/pick-one": {
-      "updated": "2026-11-05T22:54:12-05:00",
+      "updated": "2026-11-06T12:27:26-05:00",
       "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/rank": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/rate": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/say-what-you-want": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/set-a-rule": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/set-a-value": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/set-what-matters": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/sort": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/split": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/steer": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/stop": {
+      "updated": "2026-11-06T12:27:26-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "patterns/index": {
+      "updated": "2026-11-06T07:21:17-05:00",
+      "created": "2026-11-05T22:54:12-05:00"
+    },
+    "start-here/index": {
+      "updated": "2026-11-06T07:21:17-05:00",
+      "created": "2026-11-05T20:34:32-06:00"
     },
     "patterns/prior-art": {
       "updated": "2026-11-05T22:54:12-05:00",
       "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/rank": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/rate": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/say-what-you-want": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/set-a-rule": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/set-a-value": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/set-what-matters": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/sort": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/split": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/steer": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "patterns/stop": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T22:54:12-05:00"
-    },
-    "start-here/index": {
-      "updated": "2026-11-05T22:54:12-05:00",
-      "created": "2026-11-05T20:34:32-06:00"
     },
     "philosophy/free-and-anointed-will": {
       "updated": "2026-11-05T22:25:40-05:00",
@@ -447,10 +655,6 @@
       "created": "2026-11-05T20:34:32-06:00"
     },
     "concepts/index": {
-      "updated": "2026-11-05T20:34:32-06:00",
-      "created": "2026-11-05T20:34:32-06:00"
-    },
-    "reference/index": {
       "updated": "2026-11-05T20:34:32-06:00",
       "created": "2026-11-05T20:34:32-06:00"
     },
